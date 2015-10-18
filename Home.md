@@ -1,12 +1,12 @@
 Welcome to the PLA wiki!
 # Introduction
-This project contains code and data associated with Practical Learning Analytics. To start, it is intended for sharing of code and data within the group of local developers. It may eventually branch off to the actual MOOC project or be set up to simply fork to a repository that will be accessible to MOOC participants.
+This project contains code and data associated with the University of Michigan Practical Learning Analytics course. It parallels content from the videos.
 
 # Organization
 A body of code and data tables (student.course.csv, student.record.csv and see below) form the basis of this project.
 
 ##Code
-Content of the code is driven by an initial list of questions address by the course. Several advanced analyses which overlap with these questions are also included. The code will ultimately be delivered as a set of files, although it may turn out that it is best to just merge all files into one. Certainly the simplest of these questions may be easily coded and merge into the master analysis. Everything is written in R, and we make use of R packages `gplots, treemap,` and `optmatch` which are called using `library()` in R, but must be [installed from the command line](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/install.packages.html) or [Rstudio](https://www.youtube.com/watch?v=u1r5XTqrCTQ) locally if they are not already.
+Content of the code is driven by an initial list of questions address by the course. Several advanced analyses which overlap with these questions are included. Everything is written in R, and we make use of R packages `gplots, treemap,` and `optmatch` which are called using `library()` in R, but must be [installed from the command line](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/install.packages.html) or [Rstudio](https://www.youtube.com/watch?v=u1r5XTqrCTQ) locally if they are not already.
 
 Once you have a local copy of these .R files, you can cut-and-paste the commands (in gray) below. You'll need to change the paths (e.g. "~/aim-analytics/PLA-MOOC/) to reflect where these files are downloaded and stored on your machine. 
 
@@ -43,7 +43,7 @@ Once you have a local copy of these .R files, you can cut-and-paste the commands
 
 
 ##Data
-These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data on local user data. The data come in two tables: a student-course table (`student.course.csv`) and student-record table (`student.record.csv`).
+These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data from local sources. The data come in two tables: a student-course table (`student.course.csv`) and student-record table (`student.record.csv`).
 
 ###Student Record Table
 
