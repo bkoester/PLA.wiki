@@ -38,8 +38,8 @@ Once you have a local copy of these .R files, you can cut-and-paste the commands
 
 1. `R> sr <- read.csv("~/aim-analytics/PLA-MOOC/student.record.csv")`
 2. `R> sc <- read.csv("~/aim-analytics/PLA-MOOC/student.course.csv")`
-3. `R> source('~/aim-analytics/PLA-MOOC/course.pathways.treemaps.R')`
-4. `R> course.pathway.treemaps(sr,sc,"PHYSICS",140,TERM_RANGE=c(100,156), PDF=FALSE)`
+3. `R> source('~/aim-analytics/PLA-MOOC/course.pathways.barplots.R')`
+4. `R> course.pathway.barplots(sr,sc,"PHYSICS",140,TERM_RANGE=c(100,156), PDF=FALSE)`
 
 
 ##Data
