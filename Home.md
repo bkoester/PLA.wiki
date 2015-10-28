@@ -86,7 +86,17 @@ Courses taken by a student and grade received are recorded here. This may be mul
 **TERM**: Term the course was taken. This reaches TERM=60, which is also the minimum TERM for the ADMIT_TERM field in the student-record table.  
 
 ###Courses
-Below is a full list of the courses in the student course table.
+Below is a full list of the courses in the student course table. You can make the list yourself as well:
+
+1. `R> sc     <- read.csv("~/aim-analytics/PLA-MOOC/student.course.csv")`
+
+2. `R> cnames <- paste(sc$SUBJECT,sc$CATALOG_NBR,sep=" ")`
+
+3. `R> cnames <- cnames[!duplicated(cnames)]`
+
+4. `R> cnames <- cnames[order(cnames)]`
+
+5. `R> print(cnames)`
 
 ACC 271
 
