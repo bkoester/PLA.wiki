@@ -45,6 +45,9 @@ Once you have a local copy of these .R files, you can cut-and-paste the commands
 ##Data
 These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data from local sources. The data come in two tables: a student-course table (`student.course.csv`) and student-record table (`student.record.csv`).
 
+###Term Table
+This is a lookup table that maps our integer academic TERMs to human readable terms: FA 2006 = Fall 2006, WN=Winter, SP=Spring, SS =Spring/Summer, Su=Summer, etc.
+
 ###Student Record Table
 
 This includes one-time information about a student: major, gender, etc. This is one line per student.  
@@ -81,7 +84,7 @@ Courses taken by a student and grade received are recorded here. This may be mul
 **GRD_PTS_PER_UNIT**: Discrete numerical field ranging from 0-4, indicating the grade received.  
 **GPAO**: Grade point in other classes. This is up to and including the term the course was taken.
 **CUM_GPA**: Actual CUM_GPA as of the term the course was taken.  
-**DIV**: The division (science, humanities, etc.) of the SUBJECT.  
+**DIV**: The division (P=professional, H=Humanities,SS=Social Sciences, S=Science,E=Engineering,O=Other) of the SUBJECT.  
 **ANON_INSTR_ID**: Anonymized instructor ID. I haven’t used this field much yet.  
 **TERM**: Term the course was taken. This reaches TERM=60, which is also the minimum TERM for the ADMIT_TERM field in the student-record table.  
 
