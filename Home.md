@@ -41,6 +41,8 @@ Once you have a local copy of these .R files, you can cut-and-paste the commands
 3. `R> source('~/aim-analytics/PLA-MOOC/course.pathways.barplots.R')`
 4. `R> course.pathway.barplots(sr,sc,"PHYSICS",140,TERM_RANGE=c(100,156), PDF=FALSE)`
 
+**`student.term.GPA.R`** This reduces a student course table (formatted like the one we provide) into a one-line-per-student-term track of GPA. Beware when running this on the student-course table we provide; due to the fact that  student course table, and therefore the grades, GPAOs, and individuals are synthetic, the GPAs computed from the grades in this table may not be consistent with the synthetic GPAOs. 
+
 
 ##Data
 These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data from local sources. The data come in two tables: a student-course table (`student.course.csv`) and student-record table (`student.record.csv`).
