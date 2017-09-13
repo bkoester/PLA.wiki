@@ -5,7 +5,7 @@ This project contains code and data associated with the University of Michigan P
 # Organization
 A body of code and data tables (student.course.csv, student.record.csv and see below) form the basis of this project.
 
-##Code
+## Code
 Content of the code is driven by an initial list of questions address by the course. Several advanced analyses which overlap with these questions are included. Each .R file contains a main-level function as well as several subroutines with accompanying header material that describes the function of the subroutine. Everything is written in R, and we make use of R packages `gplots, treemap,` and `optmatch` which are called using `library()` in R, but must be [installed from the command line](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/install.packages.html) or [Rstudio](https://www.youtube.com/watch?v=u1r5XTqrCTQ) locally if they are not already. 
 
 Once you have a local copy of these .R files, you can cut-and-paste the commands (in gray) below. You'll need to change the paths (e.g. "~/aim-analytics/PLA-MOOC/) to reflect where these files are downloaded and stored on your machine. 
@@ -44,13 +44,13 @@ Once you have a local copy of these .R files, you can cut-and-paste the commands
 **`student.term.GPA.R`** This reduces a student course table (formatted like the one we provide) into a one-line-per-student-term track of GPA. Beware when running this on the student-course table we provide; due to the fact that  student course table, and therefore the grades, GPAOs, and individuals are synthetic, the GPAs computed from the grades in this table may not be consistent with the synthetic GPAOs. 
 
 
-##Data
+## Data
 These functions all run on synthetic data provided with this project, but may in principle be run on similarly-formatted data from local sources. The data come in two tables: a student-course table (`student.course.csv`) and student-record table (`student.record.csv`).
 
-###Term Table
+### Term Table
 This is a lookup table that maps our integer academic TERMs to human readable terms: FA 2006 = Fall 2006, WN=Winter, SP=Spring, SS =Spring/Summer, Su=Summer, etc.
 
-###Student Record Table
+### Student Record Table
 
 This includes one-time information about a student: major, gender, etc. This is one line per student.  
 **ANONID**: Anonymous ID of the student, used to merge with columns of the student course table.    
@@ -77,7 +77,7 @@ This includes one-time information about a student: major, gender, etc. This is 
 **STDNT_GROUP1**: Students are allowed up to two groups of 7 available groups denoted A-G.  
 **STDNT_GROUP2**: “”  
 
-###Student Course Table
+### Student Course Table
 Courses taken by a student and grade received are recorded here. This may be multiple lines per student.
 
 **ANONID**: Anonymous ID of the student, used to merge with columns of the student record table.  
@@ -90,7 +90,7 @@ Courses taken by a student and grade received are recorded here. This may be mul
 **ANON_INSTR_ID**: Anonymized instructor ID. I haven’t used this field much yet.  
 **TERM**: Term the course was taken. This reaches TERM=60, which is also the minimum TERM for the ADMIT_TERM field in the student-record table.  
 
-###Courses
+### Courses
 Below is a full list of the courses in the student course table. You can make the list yourself as well:
 
 1. `R> sc     <- read.csv("~/aim-analytics/PLA-MOOC/student.course.csv")`
